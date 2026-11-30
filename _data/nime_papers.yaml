@@ -39886,7 +39886,8 @@
     \ = {Bubble Drum-agog-ing: Polyrhythm Games & Other Inter Activities},\n  booktitle\
     \ = {Proceedings of the International Conference on New Interfaces for Musical\
     \ Expression},\n  year = {2012},\n  publisher = {University of Michigan},\n  address\
-    \ = {Ann Arbor, Michigan},\n  issn = {2220-4806},\n  doi = {10.5281/zenodo.1178293},\n\
+    \ = {Ann Arbor, Michigan},\n  issn = {2220-4806},\n  note = {Not in the printed\
+    \ 2012 proceedings, so there is no page range},\n  doi = {10.5281/zenodo.1178293},\n\
     \  url = {https://nime.org/proceedings/2012/nime2012_8.pdf},\n  keywords = {Bubble\
     \ Drums, WaveMachine Lab’s Drumagog, Polyrhythms.},\n  abstract = {This paper\
     \ describes the bubble drum set, along with several polyrhythm games and interactive\
@@ -39906,6 +39907,7 @@
   doi: 10.5281/zenodo.1178293
   issn: 2220-4806
   keywords: 'Bubble Drums, WaveMachine Lab’s Drumagog, Polyrhythms.'
+  note: 'Not in the printed 2012 proceedings, so there is no page range'
   publisher: University of Michigan
   title: 'Bubble Drum-agog-ing: Polyrhythm Games & Other Inter Activities'
   url: https://nime.org/proceedings/2012/nime2012_8.pdf
@@ -42875,51 +42877,53 @@
 
 - ENTRYTYPE: inproceedings
   ID: nime2013_Grierson
-  abstract: 'NoiseBear is a wireless malleable controller designed for, and in participationwith,
-    physically and cognitively disabled children. The aim of the project wasto produce
-    a musical controller that was robust, and flexible enough to be usedin a wide
-    range of interactive scenarios in participatory design workshops. NoiseBear demonstrates
-    an open ended system for designing wireless malleablecontrollers in different
-    shapes. It uses pressure sensitive material made fromconductive thread and polyester
-    cushion stuffing, to give the feel of a softtoy. The sensor networks with other
-    devices using the Bluetooth Low Energyprotocol, running on a BlueGiga BLE112 chip.
-    This contains an embedded 8051processor which manages the sensor. NoiseBear has
-    undergone an initialformative evaluation in a workshop session with four autistic
-    children, andcontinues to evolve in series of participatory design workshops.
-    The evaluationshowed that controller could be engaging for the children to use,
-    andhighlighted some technical limitations of the design. Solutions to theselimitations
-    are discussed, along with plans for future design iterations.'
+  abstract: 'NoiseBear is a wireless malleable controller designed for, and in participation
+    with, physically and cognitively disabled children. The aim of the project was
+    to produce a musical controller that was robust, and flexible enough to be used
+    in a wide range of interactive scenarios in participatory design workshops. NoiseBear
+    demonstrates an open ended system for designing wireless malleable controllers
+    in different shapes. It uses pressure sensitive material made from conductive
+    thread and polyester cushion stuffing, to give the feel of a soft toy. The sensor
+    networks with other devices using the Bluetooth Low Energy protocol, running on
+    a BlueGiga BLE112 chip. This contains an embedded 8051 processor which manages
+    the sensor. NoiseBear has undergone an initial formative evaluation in a workshop
+    session with four autistic children, and continues to evolve in series of participatory
+    design workshops. The evaluation showed that controller could be engaging for
+    the children to use, and highlighted some technical limitations of the design.
+    Solutions to these limitations are discussed, along with plans for future design
+    iterations.'
   address: 'Daejeon, Republic of Korea'
   author: Mick Grierson and Chris Kiefer
   bibtex: "@inproceedings{nime2013_Grierson,\n  author = {Mick Grierson and Chris\
     \ Kiefer},\n  title = {NoiseBear: A Malleable Wireless Controller Designed In\
-    \ Participation with Disabled Children},\n  booktitle = {Proceedings of the International\
-    \ Conference on New Interfaces for Musical Expression},\n  year = {2013},\n  month\
-    \ = {May},\n  publisher = {Graduate School of Culture Technology, KAIST},\n  address\
-    \ = {Daejeon, Republic of Korea},\n  issn = {2220-4806},\n  doi = {10.5281/zenodo.1178536},\n\
-    \  url = {https://nime.org/proceedings/2013/nime2013_227.pdf},\n  keywords = {malleable\
-    \ controllers, assistive technology, multiparametric mapping},\n  abstract = {NoiseBear\
-    \ is a wireless malleable controller designed for, and in participationwith, physically\
-    \ and cognitively disabled children. The aim of the project wasto produce a musical\
-    \ controller that was robust, and flexible enough to be usedin a wide range of\
-    \ interactive scenarios in participatory design workshops. NoiseBear demonstrates\
-    \ an open ended system for designing wireless malleablecontrollers in different\
-    \ shapes. It uses pressure sensitive material made fromconductive thread and polyester\
-    \ cushion stuffing, to give the feel of a softtoy. The sensor networks with other\
-    \ devices using the Bluetooth Low Energyprotocol, running on a BlueGiga BLE112\
-    \ chip. This contains an embedded 8051processor which manages the sensor. NoiseBear\
-    \ has undergone an initialformative evaluation in a workshop session with four\
-    \ autistic children, andcontinues to evolve in series of participatory design\
-    \ workshops. The evaluationshowed that controller could be engaging for the children\
-    \ to use, andhighlighted some technical limitations of the design. Solutions to\
-    \ theselimitations are discussed, along with plans for future design iterations.}\n\
-    }\n"
+    \ Participation with Disabled Children},\n  pages = {413--416},\n  booktitle =\
+    \ {Proceedings of the International Conference on New Interfaces for Musical Expression},\n\
+    \  year = {2013},\n  month = {May},\n  publisher = {Graduate School of Culture\
+    \ Technology, KAIST},\n  address = {Daejeon, Republic of Korea},\n  issn = {2220-4806},\n\
+    \  doi = {10.5281/zenodo.1178536},\n  url = {https://nime.org/proceedings/2013/nime2013_227.pdf},\n\
+    \  keywords = {malleable controllers, assistive technology, multiparametric mapping},\n\
+    \  abstract = {NoiseBear is a wireless malleable controller designed for, and\
+    \ in participation with, physically and cognitively disabled children. The aim\
+    \ of the project was to produce a musical controller that was robust, and flexible\
+    \ enough to be used in a wide range of interactive scenarios in participatory\
+    \ design workshops. NoiseBear demonstrates an open ended system for designing\
+    \ wireless malleable controllers in different shapes. It uses pressure sensitive\
+    \ material made from conductive thread and polyester cushion stuffing, to give\
+    \ the feel of a soft toy. The sensor networks with other devices using the Bluetooth\
+    \ Low Energy protocol, running on a BlueGiga BLE112 chip. This contains an embedded\
+    \ 8051 processor which manages the sensor. NoiseBear has undergone an initial\
+    \ formative evaluation in a workshop session with four autistic children, and\
+    \ continues to evolve in series of participatory design workshops. The evaluation\
+    \ showed that controller could be engaging for the children to use, and highlighted\
+    \ some technical limitations of the design. Solutions to these limitations are\
+    \ discussed, along with plans for future design iterations.}\n}\n"
   booktitle: Proceedings of the International Conference on New Interfaces for Musical
     Expression
   doi: 10.5281/zenodo.1178536
   issn: 2220-4806
   keywords: 'malleable controllers, assistive technology, multiparametric mapping'
   month: May
+  pages: 413--416
   publisher: 'Graduate School of Culture Technology, KAIST'
   title: 'NoiseBear: A Malleable Wireless Controller Designed In Participation with
     Disabled Children'
@@ -86796,27 +86800,26 @@
     \ for Musical Expression},\n  editor = {Andrew McPherson and Emma Frid},\n  year\
     \ = {2022},\n  month = {jun},\n  address = {Auckland, New Zealand},\n  issn =\
     \ {2220-4806},\n  articleno = {6},\n  track = {Papers},\n  doi = {10.21428/92fbeb44.51fecaab},\n\
-    \  url = {https://doi.org/10.21428%2F92fbeb44.51fecaab},\n  presentation-video\
-    \ = {https://youtu.be/L_v5P7jGK8Y},\n  abstract = {This paper explores a minimalist\
-    \ approach to live coding using a single input parameter to manipulate the graph\
-    \ structure of a finite state machine through a stream of bits. This constitutes\
-    \ an example of bottom-up live coding, which operates on a low level language\
-    \ to generate a high level structure output. Here we examine systematically how\
-    \ to apply mappings of continuous gestural interactions to develop a bottom-up\
-    \ system for predicting programming behaviours. We conducted a statistical analysis\
-    \ based on a controlled data generation procedure. The findings concur with the\
-    \ subjective experience of the behavior of the system when the user modulates\
-    \ the sampling frequency of a variable clock using a knob as an input device.\
-    \ This suggests that a sequential predictive model may be applied towards the\
-    \ development of a tactically predictive system according to Tanimoto’s hierarchy\
-    \ of liveness. The code is provided in a git repository.}\n}\n"
+    \  url = {https://doi.org/10.21428%2F92fbeb44.51fecaab},\n  abstract = {This paper\
+    \ explores a minimalist approach to live coding using a single input parameter\
+    \ to manipulate the graph structure of a finite state machine through a stream\
+    \ of bits. This constitutes an example of bottom-up live coding, which operates\
+    \ on a low level language to generate a high level structure output. Here we examine\
+    \ systematically how to apply mappings of continuous gestural interactions to\
+    \ develop a bottom-up system for predicting programming behaviours. We conducted\
+    \ a statistical analysis based on a controlled data generation procedure. The\
+    \ findings concur with the subjective experience of the behavior of the system\
+    \ when the user modulates the sampling frequency of a variable clock using a knob\
+    \ as an input device. This suggests that a sequential predictive model may be\
+    \ applied towards the development of a tactically predictive system according\
+    \ to Tanimoto’s hierarchy of liveness. The code is provided in a git repository.}\n\
+    }\n"
   booktitle: Proceedings of the International Conference on New Interfaces for Musical
     Expression
   doi: 10.21428/92fbeb44.51fecaab
   editor: Andrew McPherson and Emma Frid
   issn: 2220-4806
   month: jun
-  presentation-video: https://youtu.be/L_v5P7jGK8Y
   title: 'Bottom-up live coding: Analysis of continuous interactions towards predicting
     programming behaviours'
   track: Papers
@@ -86909,32 +86912,30 @@
     \  editor = {Andrew McPherson and Emma Frid},\n  year = {2022},\n  month = {jun},\n\
     \  address = {Auckland, New Zealand},\n  issn = {2220-4806},\n  articleno = {8},\n\
     \  track = {Papers},\n  doi = {10.21428/92fbeb44.4308fb94},\n  url = {https://doi.org/10.21428%2F92fbeb44.4308fb94},\n\
-    \  presentation-video = {https://youtu.be/PUlGjAblfPM},\n  abstract = {We present\
-    \ a systematic review of voice-centered NIME publications from the past two decades.\
-    \ Musical expression has been a key driver of innovation in voicebased technologies,\
-    \ from traditional architectures that amplify singing to cutting-edge research\
-    \ in vocal synthesis. NIME conference has emerged as a prime venue for innovative\
-    \ vocal interfaces. However, there hasn’t been a systematic analysis of all voice-related\
-    \ work or an effort to characterize their features. Analyzing trends in Vocal\
-    \ NIMEs can help the community better understand common interests, identify uncharted\
-    \ territories, and explore directions for future research. We identified a corpus\
-    \ of 98 papers about Vocal NIMEs from 2001 to 2021, which we analyzed in 3 ways.\
-    \ First, we automatically extracted latent themes and possible categories using\
-    \ natural language processing. Taking inspiration from concepts surfaced through\
-    \ this process, we then defined several core dimensions with associated descriptors\
-    \ of Vocal NIMEs and assigned each paper relevant descriptors under each dimension.\
-    \ Finally, we defined a classification system, which we then used to uniquely\
-    \ and more precisely situate each paper on a map, taking into account the overall\
-    \ goals of each work. Based on our analyses, we present trends and challenges,\
-    \ including questions of gender and diversity in our community, and reflect on\
-    \ opportunities for future work.}\n}\n"
+    \  abstract = {We present a systematic review of voice-centered NIME publications\
+    \ from the past two decades. Musical expression has been a key driver of innovation\
+    \ in voicebased technologies, from traditional architectures that amplify singing\
+    \ to cutting-edge research in vocal synthesis. NIME conference has emerged as\
+    \ a prime venue for innovative vocal interfaces. However, there hasn’t been a\
+    \ systematic analysis of all voice-related work or an effort to characterize their\
+    \ features. Analyzing trends in Vocal NIMEs can help the community better understand\
+    \ common interests, identify uncharted territories, and explore directions for\
+    \ future research. We identified a corpus of 98 papers about Vocal NIMEs from\
+    \ 2001 to 2021, which we analyzed in 3 ways. First, we automatically extracted\
+    \ latent themes and possible categories using natural language processing. Taking\
+    \ inspiration from concepts surfaced through this process, we then defined several\
+    \ core dimensions with associated descriptors of Vocal NIMEs and assigned each\
+    \ paper relevant descriptors under each dimension. Finally, we defined a classification\
+    \ system, which we then used to uniquely and more precisely situate each paper\
+    \ on a map, taking into account the overall goals of each work. Based on our analyses,\
+    \ we present trends and challenges, including questions of gender and diversity\
+    \ in our community, and reflect on opportunities for future work.}\n}\n"
   booktitle: Proceedings of the International Conference on New Interfaces for Musical
     Expression
   doi: 10.21428/92fbeb44.4308fb94
   editor: Andrew McPherson and Emma Frid
   issn: 2220-4806
   month: jun
-  presentation-video: https://youtu.be/PUlGjAblfPM
   title: 'Voice at NIME: a Taxonomy of New Interfaces for Vocal Musical Expression'
   track: Papers
   url: https://doi.org/10.21428%2F92fbeb44.4308fb94
@@ -87333,15 +87334,14 @@
     \ Expression},\n  editor = {Andrew McPherson and Emma Frid},\n  year = {2022},\n\
     \  month = {jun},\n  address = {Auckland, New Zealand},\n  issn = {2220-4806},\n\
     \  articleno = {16},\n  track = {Papers},\n  doi = {10.21428/92fbeb44.58efca21},\n\
-    \  url = {https://doi.org/10.21428%2F92fbeb44.58efca21},\n  presentation-video\
-    \ = {https://youtu.be/Awp5-oxL-NM},\n  abstract = {This paper describes a toolkit\
-    \ for analyzing the NIME proceedings archive, which facilitates the bibliometric\
-    \ study of the conference papers and the identification of trends and patterns.\
-    \ The toolkit is implemented as a collection of Python methods that aggregate,\
-    \ scrape and retrieve various meta-data from published papers. Extracted data\
-    \ is stored in a large numeric table as well as plain text files. Analytical functions\
-    \ within the toolkit can be easily extended or modified. The text mining script\
-    \ that can be highly customized without the need for programming. The toolkit\
+    \  url = {https://doi.org/10.21428%2F92fbeb44.58efca21},\n  abstract = {This paper\
+    \ describes a toolkit for analyzing the NIME proceedings archive, which facilitates\
+    \ the bibliometric study of the conference papers and the identification of trends\
+    \ and patterns. The toolkit is implemented as a collection of Python methods that\
+    \ aggregate, scrape and retrieve various meta-data from published papers. Extracted\
+    \ data is stored in a large numeric table as well as plain text files. Analytical\
+    \ functions within the toolkit can be easily extended or modified. The text mining\
+    \ script that can be highly customized without the need for programming. The toolkit\
     \ uses only publicly available information organized in standard formats, and\
     \ is available as open-source software to promote continuous development in step\
     \ with the NIME archive.}\n}\n"
@@ -87351,7 +87351,6 @@
   editor: Andrew McPherson and Emma Frid
   issn: 2220-4806
   month: jun
-  presentation-video: https://youtu.be/Awp5-oxL-NM
   title: A Toolkit for the Analysis of the NIME Proceedings Archive
   track: Papers
   url: https://doi.org/10.21428%2F92fbeb44.58efca21
@@ -87841,25 +87840,24 @@
     \ Emma Frid},\n  year = {2022},\n  month = {jun},\n  address = {Auckland, New\
     \ Zealand},\n  issn = {2220-4806},\n  articleno = {25},\n  track = {Papers},\n\
     \  doi = {10.21428/92fbeb44.803c24dd},\n  url = {https://doi.org/10.21428%2F92fbeb44.803c24dd},\n\
-    \  presentation-video = {https://youtu.be/WO766vmghcQ},\n  abstract = {This paper\
-    \ describes the development of CAVI, a coadaptive audiovisual instrument for collaborative\
-    \ humanmachine improvisation. We created this agent-based live processing system\
-    \ to explore how a machine can interact musically based on a human performer’s\
-    \ bodily actions. CAVI utilized a generative deep learning model that monitored\
-    \ muscle and motion data streamed from a Myo armband worn on the performer’s forearm.\
-    \ The generated control signals automated layered time-based effects modules and\
-    \ animated a virtual body representing the artificial agent. In the final performance,\
-    \ two expert musicians (a guitarist and a drummer) performed with CAVI. We discuss\
-    \ the outcome of our artistic exploration, present the scientific methods it was\
-    \ based on, and reflect on developing an interactive system that is as much an\
-    \ audiovisual composition as an interactive musical instrument.}\n}\n"
+    \  abstract = {This paper describes the development of CAVI, a coadaptive audiovisual\
+    \ instrument for collaborative humanmachine improvisation. We created this agent-based\
+    \ live processing system to explore how a machine can interact musically based\
+    \ on a human performer’s bodily actions. CAVI utilized a generative deep learning\
+    \ model that monitored muscle and motion data streamed from a Myo armband worn\
+    \ on the performer’s forearm. The generated control signals automated layered\
+    \ time-based effects modules and animated a virtual body representing the artificial\
+    \ agent. In the final performance, two expert musicians (a guitarist and a drummer)\
+    \ performed with CAVI. We discuss the outcome of our artistic exploration, present\
+    \ the scientific methods it was based on, and reflect on developing an interactive\
+    \ system that is as much an audiovisual composition as an interactive musical\
+    \ instrument.}\n}\n"
   booktitle: Proceedings of the International Conference on New Interfaces for Musical
     Expression
   doi: 10.21428/92fbeb44.803c24dd
   editor: Andrew McPherson and Emma Frid
   issn: 2220-4806
   month: jun
-  presentation-video: https://youtu.be/WO766vmghcQ
   title: 'CAVI: A Coadaptive Audiovisual Instrument–Composition'
   track: Papers
   url: https://doi.org/10.21428%2F92fbeb44.803c24dd
@@ -88530,26 +88528,24 @@
     \ Expression},\n  editor = {Andrew McPherson and Emma Frid},\n  year = {2022},\n\
     \  month = {jun},\n  address = {Auckland, New Zealand},\n  issn = {2220-4806},\n\
     \  articleno = {38},\n  track = {Papers},\n  doi = {10.21428/92fbeb44.ed873363},\n\
-    \  url = {https://doi.org/10.21428%2F92fbeb44.ed873363},\n  presentation-video\
-    \ = {https://www.youtube.com/watch?v=Hr6B5dIhMVo},\n  abstract = {Automated processes\
-    \ in musical instruments can serve to free a performer from the physical and mental\
-    \ constraints of music performance, allowing them to expressively control more\
-    \ aspects of music simultaneously. Modular synthesis has been a prominent platform\
-    \ for exploring automation through the use of sequencers and has therefore fostered\
-    \ a tradition of user interface design utilizing increasingly complex abstraction\
-    \ methods. We investigate the history of sequencer design from this perspective\
-    \ and introduce machine learning as a potential source for a new type of intelligent\
-    \ abstraction. We then offer a case study based on this approach and present Latent\
-    \ Drummer, which is a prototype system dedicated to integrating machine learning-based\
-    \ interface abstractions into the tradition of sequencers for modular synthesis.}\n\
-    }\n"
+    \  url = {https://doi.org/10.21428%2F92fbeb44.ed873363},\n  abstract = {Automated\
+    \ processes in musical instruments can serve to free a performer from the physical\
+    \ and mental constraints of music performance, allowing them to expressively control\
+    \ more aspects of music simultaneously. Modular synthesis has been a prominent\
+    \ platform for exploring automation through the use of sequencers and has therefore\
+    \ fostered a tradition of user interface design utilizing increasingly complex\
+    \ abstraction methods. We investigate the history of sequencer design from this\
+    \ perspective and introduce machine learning as a potential source for a new type\
+    \ of intelligent abstraction. We then offer a case study based on this approach\
+    \ and present Latent Drummer, which is a prototype system dedicated to integrating\
+    \ machine learning-based interface abstractions into the tradition of sequencers\
+    \ for modular synthesis.}\n}\n"
   booktitle: Proceedings of the International Conference on New Interfaces for Musical
     Expression
   doi: 10.21428/92fbeb44.ed873363
   editor: Andrew McPherson and Emma Frid
   issn: 2220-4806
   month: jun
-  presentation-video: https://www.youtube.com/watch?v=Hr6B5dIhMVo
   title: 'Latent Drummer: A New Abstraction for Modular Sequencers'
   track: Papers
   url: https://doi.org/10.21428%2F92fbeb44.ed873363

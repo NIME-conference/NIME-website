@@ -70,7 +70,7 @@ permalink: /committees/
 > On 17 April 2024 the Steering Committee ceased its functions, and governance was officially transferred to the [NIME Board](https://nime.org/board/). The Steering Committee was responsible for guiding the future direction of the NIME conference. It was composed of previous, current and future NIME conference chairs.
 
 * [Fabio Morreale](https://profiles.auckland.ac.nz/f-morreale) (Chair of the Steering Committee, Chair NIME 2022)
-* [Sasha Leitman](http://sashaleitman.com/) (Chair NIME 2022)
+* [Sasha Leitman](https://sashaleitman.com/) (Chair NIME 2022)
 * [Ico Bukvic](https://ico.bukvic.net/) (Chair NIME 2018)
 * [Hugo Solís](http://hugosolis.net/en) (Chair NIME 2023)
 * [Eric Pérez Segura](https://mx.linkedin.com/in/eric-p%C3%A9rez-segura-358b919b) (Chair NIME 2023)
