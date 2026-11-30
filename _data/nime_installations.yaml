@@ -277,11 +277,11 @@
   articleno: 5
   author: jasch
   bibtex: "@inproceedings{nime2006_installations_jasch,\n  author = {jasch},\n  title\
-    \ = {codespace_<tag>},\n  pages = {431},\n  numpages = {1},\n  booktitle = {Proceedings\
-    \ of the International Conference on New Interfaces for Musical Expression},\n\
-    \  editor = {Atau Tanaka},\n  year = {2006},\n  month = {June},\n  publisher =\
-    \ {IRCAM – Centre Pompidou},\n  address = {Paris, France},\n  issn = {2220-4806},\n\
-    \  articleno = {5},\n  track = {Installations},\n  doi = {10.5281/zenodo.23408925},\n\
+    \ = {codespace_&lt;tag&gt;},\n  pages = {431},\n  numpages = {1},\n  booktitle\
+    \ = {Proceedings of the International Conference on New Interfaces for Musical\
+    \ Expression},\n  editor = {Atau Tanaka},\n  year = {2006},\n  month = {June},\n\
+    \  publisher = {IRCAM – Centre Pompidou},\n  address = {Paris, France},\n  issn\
+    \ = {2220-4806},\n  articleno = {5},\n  track = {Installations},\n  doi = {10.5281/zenodo.23408925},\n\
     \  url = {https://nime.org/proceedings/2006/nime2006_431.pdf},\n  urlsuppl1 =\
     \ {http://www.jasch.ch/},\n  abstract = {The focal point of this installation\
     \ lies in the relationship between the visitors and an abstract audiovisual world,\
@@ -315,7 +315,7 @@
   numpages: 1
   pages: 431
   publisher: IRCAM – Centre Pompidou
-  title: codespace_<tag>
+  title: codespace_&lt;tag&gt;
   track: Installations
   url: https://nime.org/proceedings/2006/nime2006_431.pdf
   urlsuppl1: http://www.jasch.ch/
