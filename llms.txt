@@ -1,0 +1,44 @@
+---
+# Front matter so Jekyll fills in the URLs. Format: https://llmstxt.org
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# NIME
+
+> {{ site.description | strip }}
+
+NIME began as a workshop at the ACM Conference on Human Factors in Computing Systems (CHI) in 2001 and has been held annually since. This website is the permanent repository for the NIME proceedings (ISSN 2220-4806). Each entry in the proceedings has its own page with a citation and, where available, an abstract and PDF link.
+
+If you need the whole bibliography, please download the data files below instead of crawling the individual pages.
+
+## Proceedings
+
+- [Papers]({{ '/papers/' | absolute_url }}): all peer-reviewed papers since 2001, plus notes on licensing, peer review and indexing
+- [Music]({{ '/music/' | absolute_url }}): peer-reviewed music performed at NIME
+- [Installations]({{ '/installations/' | absolute_url }}): peer-reviewed installations shown at NIME
+- [alt.nime]({{ '/alt/' | absolute_url }}): peer-reviewed alt.nime works
+- [ISSN and ISBNs]({{ '/isbn/' | absolute_url }}): identifiers for the series and annual volumes
+- [Retracted works]({{ '/retracted/' | absolute_url }}): works retracted from the proceedings
+
+## Bulk data
+
+- [Bibliography downloads](https://nime-conference.github.io/NIME-bibliography/): complete metadata and abstracts as BibTeX, CSV, YAML and JSON
+- [Bibliography source](https://github.com/NIME-conference/NIME-bibliography): the BibTeX files, and where to report errors
+- [Zenodo community](https://zenodo.org/communities/nime_conference/): archived PDFs and supplementary media
+- [Zenodo yearly archives](https://zenodo.org/communities/nime_conference_archive/): one Zip file of PDFs per year
+
+## Conference and community
+
+- [Upcoming conferences]({{ '/' | absolute_url }}): dates and locations
+- [Past NIMEs]({{ '/past-nimes/' | absolute_url }}): every edition since 2001, with archived websites
+- [Hosting]({{ '/hosting/' | absolute_url }}): how to bid to host a future conference
+- [Board]({{ '/board/' | absolute_url }}): members and terms of reference
+- [Statements]({{ '/statements/' | absolute_url }}): conduct, diversity, environment and ethics
+
+## Optional
+
+- [Committees]({{ '/committees/' | absolute_url }}): standing committees
+- [Communities]({{ '/communities/' | absolute_url }}): groups active during and between conferences
+- [Mentorship]({{ '/mentorship/' | absolute_url }}): support for newcomers
+- [Mailing list]({{ '/mailinglist/' | absolute_url }}): announcements and how to subscribe

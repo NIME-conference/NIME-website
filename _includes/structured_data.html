@@ -1,0 +1,41 @@
+{%- comment -%}
+schema.org description of NIME and its proceedings, for the homepage only.
+Complements the WebSite node that jekyll-seo-tag emits. "Organization" does not
+imply a legal entity. Keep sameAs to profiles that are NIME's own, or that are
+records about NIME itself; the social ones are also listed in social.md.
+{%- endcomment -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "{{ '/#organization' | absolute_url }}",
+      "name": "International Conference on New Interfaces for Musical Expression",
+      "alternateName": "NIME",
+      "description": {{ site.description | strip | jsonify }},
+      "url": "{{ '/' | absolute_url }}",
+      "logo": "{{ site.logo | absolute_url }}",
+      "sameAs": [
+        "https://www.linkedin.com/company/nimeconf",
+        "https://github.com/NIME-conference",
+        "https://www.wikidata.org/wiki/Q4326497",
+        "https://en.wikipedia.org/wiki/New_Interfaces_for_Musical_Expression"
+      ]
+    },
+    {
+      "@type": "Periodical",
+      "@id": "{{ '/#proceedings' | absolute_url }}",
+      "name": "Proceedings of the International Conference on New Interfaces for Musical Expression",
+      "alternateName": "NIME Proceedings",
+      "issn": "2220-4806",
+      "url": "{{ '/papers/' | absolute_url }}",
+      "publisher": { "@id": "{{ '/#organization' | absolute_url }}" },
+      "sameAs": [
+        "https://portal.issn.org/resource/ISSN/2220-4806",
+        "https://zenodo.org/communities/nime_conference/"
+      ]
+    }
+  ]
+}
+</script>
